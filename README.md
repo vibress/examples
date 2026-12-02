@@ -24,3 +24,7 @@ No download URL, package name, install command or compatibility claim is adverti
 ## License
 
 Proposed MIT license: see [LICENSE.proposed](LICENSE.proposed). Adoption and publication require the repository owner's decision.
+
+## Public API example
+
+See [read-only health and content integration](docs/PUBLIC_API.md). No live service or credentials are needed for fixture tests.
