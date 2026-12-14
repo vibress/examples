@@ -28,3 +28,7 @@ Proposed MIT license: see [LICENSE.proposed](LICENSE.proposed). Adoption and pub
 ## Public API example
 
 See [read-only health and content integration](docs/PUBLIC_API.md). No live service or credentials are needed for fixture tests.
+
+## External application example
+
+See [External CRM consumer reference](examples/external-crm-consumer/README.md) (imported from `vibress/vibress` @ `9b45e0278845c80448744e3a3926ef91d0acdab7`), demonstrating the public `@vibress/platform-kernel` boundary without private Core imports.
