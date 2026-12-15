@@ -1,4 +1,4 @@
-"""Read-only public API example for Core v1.1.0; no credentials."""
+"""Read-only public API example for Core v0.2.0; no credentials."""
 import argparse
 import json
 import ssl
